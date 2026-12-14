@@ -781,9 +781,9 @@ const DAYS = [
   key:"d29", date:"2026-12-29", dnum:"29", dow:"화", dowFull:"화요일", short:"징안",
   title:"소롱바오 오픈런, 징안사와 헤드스파",
   areas:["난징동루","징안사","난징시루"],
-  flag:{ t:"점심 荣宅 Mi-Shang은 예약 필수", s:"아침은 莱莱小笼 8시 오픈런, 저녁 양꼬치는 16:30~17:00에 위챗 원격 대기" },
+  flag:{ t:"점심은 점도덕 딤섬 (쑤허완 万象天地점)", s:"아침은 莱莱小笼 8시 오픈런, 저녁 양꼬치는 16:30~17:00에 위챗 원격 대기" },
   startHotel:true, endHotel:true, showHotel:true,
-  views:[{ key:"stops", label:"난징시루", ids:["jingan","spottable","zhangyuan","rongzhai","mushiji","henjiu"] },{ key:"walk", label:"시티워크", ids:["suhehaus","xiniu","fotografiska","cometa"] },{ key:"am", label:"아침", ids:AM_VIEW },{ key:"all", label:"전체 동선" }],
+  views:[{ key:"stops", label:"난징시루", ids:["jingan","spottable","zhangyuan","diandude","mushiji","henjiu"] },{ key:"walk", label:"시티워크", ids:["suhehaus","xiniu","fotografiska","cometa"] },{ key:"am", label:"아침", ids:AM_VIEW },{ key:"all", label:"전체 동선" }],
   defaultView:"stops",
   stops:[
     bf("lailai", { kind:"main", time:"08:00 오픈런", sub:"숙소에서 걸어서 8분, 게살 소롱바오로 아침" }),
@@ -801,13 +801,15 @@ const DAYS = [
     { id:"zhangyuan", kind:"main", cat:"sight", name:"장위안 스쿠먼 골목", zh:"张园", time:"11:20",
       sub:"오래된 스쿠먼 골목을 정비한 거리", lng:121.4600, lat:31.2282, addr:"上海市静安区威海路590弄 张园", amap:"张园",
       tips:["+ 상하이에 남은 가장 큰 스쿠먼 건축군을 고쳐 전시와 상점이 들어선 곳, 사진 찍기 좋아요",
-            "+ 롱자이까지 걸어서 5분 안팎"] },
-    { id:"rongzhai", kind:"main", cat:"food", name:"롱자이 미샹 (프라다)", zh:"荣宅 Mi-Shang", time:"12:00 점심",
-      sub:"프라다가 복원한 저택에서 식사", lng:121.4575, lat:31.2280, addr:"上海市静安区陕西北路186号 荣宅",
-      tel:tel("+86 21 2218 0388","tel:+862122180388"), email:"mishang.rsvn@prada.com", amap:"荣宅", badges:["예약 필수"],
-      tips:["+ 1918년에 지은 저택을 프라다가 복원한 곳이라 식사 전후로 건물도 둘러보기",
-            "+ 예약 확정 메일은 캡처해 두기",
-            "+ 식사 후 난징시루(恒隆广场, 兴业太古汇)를 구경하며 스파로"] },
+            "+ 점심 점도덕(万象天地점)까지 택시로 10~15분"] },
+    { id:"diandude", kind:"main", cat:"food", name:"점도덕 딤섬", zh:"点都德", time:"12:00 점심",
+      sub:"광둥식 딤섬, 쑤허완 万象天地점", lng:121.4815, lat:31.2443, addr:"上海市静安区福建北路100号 苏河湾万象天地东里 LG257~261",
+      amap:"点都德 万象天地店",
+      tips:["+ 시그니처 홍미창펀(찹쌀피+튀김+새우), 상탕차이신, 오이절임 추천. 볶음면, 완탕면은 건너뛰어도 OK",
+            "+ 쑤저우강 북쪽 쑤허완 万象天地 지하 2층(LG). 징안구에서 난징시루 쪽엔 지점이 없어서 여기가 가까워요",
+            "+ 바로 옆이 쑤허하우스라 시티워크 후보와 이어 붙이기 좋아요",
+            "+ 식사 후 헤드스파(吴江路)까지 택시로 10~15분"],
+      warn:["+ 주소는 지도 사이트 정보라 오래됐을 수 있어요. 가기 전에 고덕지도나 따종디엔핑에서 영업 여부 확인"] },
     { id:"mushiji", kind:"main", cat:"spa", name:"무씨지 헤드스파", zh:"沐四季 (南京西路店)", time:"15:00",
       sub:"60~90분 헤드스파", lng:121.4603, lat:31.2297, addr:"上海市静安区吴江路158号 中创大厦806室", amap:"沐四季 吴江路",
       tips:["오후에 60~90분 헤드스파 (노션 메모)",
@@ -835,7 +837,7 @@ const DAYS = [
       sub:"와규덮밥과 망고스틴 빙수", lng:121.4715, lat:31.2445, addr:"上海市静安区西藏北路166号 静安大悦城南座8楼",
       hours:"11:00–14:00, 16:30–21:00", amap:"呆板 静安大悦城",
       tips:["+ 호텔에서 차로 5~10분"] },
-    { id:"suhehaus", kind:"cand", slot:"시티워크 후보", anchor:"rongzhai", cat:"sight", name:"쑤허하우스", zh:"苏河皓司 SUHE HAUS",
+    { id:"suhehaus", kind:"cand", slot:"시티워크 후보", anchor:"diandude", cat:"sight", name:"쑤허하우스", zh:"苏河皓司 SUHE HAUS",
       sub:"1931년 은행 창고를 바꾼 아르데코 전시 공간", lng:121.4742, lat:31.2440, addr:"上海市静安区文安路30号", hours:"화~토 10:30–18:00 (일·월 휴관)",
       amap:"苏河皓司 SUHE HAUS",
       tips:["시작은 8·12호선 曲阜路站 2번 출구 (인민광장역에서 8호선 한 정거장), 출구에서 110~230m",
@@ -1234,10 +1236,11 @@ const FOOD = {
   "spottable": { photo:"SPOT TABLE 何东旧居", cover:"coffee:set",
     res:{ lv:"walk", when:"필요 없어요", how:["+ 예약 없이 들르는 카페예요"] },
     dishes:[ { ko:"올인원 세트", note:"원두 하나로 블랙, 밀크, 시그니처 세 잔", add:true, art:"coffee:set", q:"SPOT TABLE 何东旧居 一豆三喝" } ] },
-  "rongzhai": { photo:"荣宅 Mi Shang", cover:"course",
-    res:{ lv:"must", when:"2주 전쯤, 늦어도 일주일 전", how:["이메일 mishang.rsvn@prada.com 또는 전화 +86 21 2218 0388 (노션 메모)","+ 영어 메일로 날짜, 시간, 인원(2명), 이름, 연락처를 보내고 확정 답장을 받아두기","+ 프라다 공식 안내 기준 운영 시간 10:00–22:00"],
-      copy:"Hello,\nI would like to book a table for 2 at Mi Shang Prada Rong Zhai on Tuesday, December 29, 2026 at 12:00 (lunch).\nName: [영문 이름]\nPhone: +82-[휴대폰 번호]\nCould you please confirm the reservation? Thank you.", copyLabel:"예약 메일 문장 복사" },
-    dishes:[ { ko:"상하이 요리", zh:"本帮菜", note:"자세한 메뉴는 예약 메일에서 물어봐도 돼요", add:true, art:"course", q:"荣宅 米上 Mi Shang 菜" } ] },
+  "diandude": { photo:"点都德 红米肠粉", cover:"course",
+    res:{ lv:"queue", when:"당일 점심, 11:30 전후", how:["+ 따종디엔핑에서 点都德를 검색해 排队/取号 버튼이 있으면 원격 대기, 없으면 현장 대기","+ 점심 피크(12~13시) 전에 도착하면 여유 있어요"] },
+    dishes:[ { ko:"홍미창펀", zh:"红米肠粉", note:"찹쌀피+튀김+새우, 시그니처", add:true, art:"course", q:"点都德 红米肠粉" },
+             { ko:"상탕차이신", zh:"上汤菜心", note:"맑은 육수에 데친 채소", add:true, art:"course", q:"点都德 上汤菜心" },
+             { ko:"오이절임", zh:"腌黄瓜", note:"느끼함을 잡아줘요", add:true, art:"course", q:"点都德 拍黄瓜" } ] },
   "henjiu": { photo:"很久以前羊肉串", cover:"skewer:lamb", shot:IMG_HENJIU_THREAD, shotCap:"스레드 @mistymorning___ 헌지우이치엔 단골의 비주류 메뉴 추천",
     res:{ lv:"remote", when:"당일 16:30~17:00", how:["위챗에서 很久以前 공식 계정이나 미니프로그램을 찾아 원격 대기 (노션 메모)","+ 영업이 오후 5시부터라 그 전에 번호를 받아두는 방식이에요","+ 따종디엔핑 排队 버튼으로도 확인","+ 번호가 지나가면 대기 화면을 직원에게 보여주고 복구되는지 물어보기"] },
     menuNote:"북경대·인민대 교환학생이 정리한 메뉴 기준, 2인 ¥292 선",
@@ -1307,12 +1310,12 @@ function anchorLine(s, d){
 }
 const RES_PLAN = [
   { t:"출발 전에 예약해 두기", items:[
-    ["d29","rongzhai","荣宅 Mi-Shang","12/29 점심","2주 전쯤 이메일, 늦어도 일주일 전"],
     ["d28","yeshanghai","夜上海","12/28 저녁","따종디엔핑 예약이 2주 전(12/14 무렵) 열려요"] ]},
   { t:"그날 대기·주문 걸기", items:[
     ["d27","libaixie","李百蟹 게살국수","12/27 14:30 점심","현장 줄서기, 14시 전후는 대기 거의 없음"],
     ["d27","jingyunhua","京云华","12/27 저녁","현장 대기, 영업시간 방문 전 확인"],
     ["d28","amashouzuo","阿嬷手作","12/28 오전 주문","미니프로그램으로 오전에 주문, 오후 픽업"],
+    ["d29","diandude","点都德 万象天地店","12/29 점심","따종디엔핑 원격 대기 또는 현장 대기"],
     ["d29","lailai","莱莱小笼","12/29 08:00 오픈런","줄 서며 미리 주문·결제, 대기 20~30분"],
     ["d29","henjiu","很久以前 양꼬치","12/29 저녁","16:30~17:00 위챗 원격 대기"] ]},
   { t:"대안으로 바꿀 때", items:[
@@ -1402,7 +1405,7 @@ const MAPNAME = { "qushui":"취수이란팅", "qushui-am":"취수이란팅", "ko
   "dahuchun":"다후춘", "jianbing":"지엔빙", "shendacheng":"선다청", "lailai":"라이라이 샤오롱",
   "captain":"캡틴 조지", "wukang":"우캉맨션", "iccf":"ICCF 가든", "sinan":"쓰난공관", "amashouzuo":"신천지 아마수작", "yeshanghai":"예상하이",
   "linshi":"임시정부 청사", "tianzifang":"톈쯔팡", "daiban-ryg":"다이반", "dadong":"다둥",
-  "jingan":"징안사", "spottable":"스팟 테이블", "zhangyuan":"장위안", "rongzhai":"롱자이 미샹", "mushiji":"무씨지 헤드스파", "henjiu":"헌지우이치엔",
+  "jingan":"징안사", "spottable":"스팟 테이블", "zhangyuan":"장위안", "diandude":"점도덕", "mushiji":"무씨지 헤드스파", "henjiu":"헌지우이치엔",
   "hugongguan":"후궁관", "chenglonghang":"청룽항 셰왕푸", "mulino":"물리노", "daiban-joy":"다이반", "suhehaus":"SUHE HAUS", "xiniu":"코뿔소 서점", "fotografiska":"포토그라피스카", "cometa":"COMETA" };
 DAYS.forEach(d => d.stops.forEach(st => { if (MAPNAME[st.id]) st.mapName = MAPNAME[st.id]; }));
 
@@ -1412,7 +1415,6 @@ const CHECK = [
     { id:"c-xmas", t:"크리스마스 마켓 티켓 예매", s:"SmartShanghai 또는 위챗 SmTk. 주말 ¥38, 현장 ¥48, 매진 주의" },
     { id:"c-pickup", t:"트립닷컴 공항 픽업 예약", s:"12/26 PVG T1 → 취수이란팅, 픽업 15:50. 견적과 취소 규정 확인" },
     { id:"c-yeshang", t:"夜上海 따종디엔핑 예약", s:"12/28 저녁. 2주 전(12/14 무렵)에 예약이 열려요" },
-    { id:"c-rong", t:"荣宅 Mi-Shang 식사 예약", s:"12/29 점심", tel:["+86 21 2218 0388","tel:+862122180388"], mail:"mishang.rsvn@prada.com" },
     { id:"c-spa", t:"+ 沐四季 헤드스파 시간 확인", s:"12/29 오후, 60~90분" }
   ]},
   { g:"앱과 통신", items:[
