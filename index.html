@@ -607,9 +607,9 @@ const DAYS = [
   startHotel:false, endHotel:false, showHotel:false,
   views:[{ key:"all", label:"전체 동선" }], defaultView:"all",
   stops:[
-    { id:"f-out", kind:"flight", cat:"plane", name:"인천 출발", time:"14:10", sub:"OZ0365, 상하이 푸둥 T1행",
+    { id:"f-out", kind:"flight", cat:"plane", name:"인천 출발", time:"14:10", sub:"KE889, 상하이 푸둥 T1행",
       legNext:"비행 약 2시간",
-      info:[["편명","OZ0365"],["출발","12/26(토) 14:10 인천"],["도착","15:10 상하이 푸둥 T1 (현지 시각)"]],
+      info:[["편명","KE889"],["출발","12/26(토) 14:10 인천 제2터미널"],["도착","15:10 상하이 푸둥 T1 (현지 시각)"]],
       tips:["탑승 전에 트립닷컴 앱 채팅으로 픽업 기사가 먼저 연락해요. 한국어로 보내도 자동 번역돼요",
             "+ 중국은 한국보다 1시간 느려요. 도착 15:10은 현지 시각이에요",
             "+ 보조배터리는 위탁할 수 없고, 기내에서도 선반 대신 몸에 지녀요"] },
@@ -625,8 +625,8 @@ const DAYS = [
       warn:["+ 도착층에서 말 거는 호객 기사는 따라가지 말기. 픽업 기사는 앱 채팅으로 만날 곳을 알려줘요"] },
     { id:"qushui", kind:"main", cat:"spa", name:"취수이란팅 홍차오점", zh:"曲水兰亭 (虹桥店)", time:"저녁부터 24시간",
       sub:"24시간권으로 첫날 밤 푹 쉬기", lng:121.3975, lat:31.2000, addr:"上海市闵行区虹梅路3337号", hours:"24시간",
-      amap:"曲水兰亭 虹梅路3337号", badges:["여권 실물 필수","24시간권"],
-      tips:["11/27 이후 클룩에서 다시 예매하거나 현장에서 결제",
+      amap:"曲水兰亭 虹梅路3337号", badges:["여권 실물 필수","24시간권 예약 확정"],
+      tips:["클룩에서 24시간권(2인) 예약 확정 — 예약번호와 바우처는 클룩 앱 예약 내역에서 확인 (노션 메모)",
             "+ 입장할 때 포함 항목(식사, 휴게 공간)과 유료 항목(마사지 등)을 먼저 확인",
             "+ 목욕 구역은 남녀가 나뉘니 어머님과 만날 장소와 시간을 미리 정해두기",
             "+ 캐리어는 프런트에 맡기고 귀중품만 락커에"],
@@ -642,10 +642,10 @@ const DAYS = [
   views:[{ key:"core", label:"와이탄 일대", ids:["hotel-in","renmin","baoshifu","nanjingrd","libaixie","yuyuan","bund","xmas","jingyunhua"] },{ key:"all", label:"전체 동선" }],
   defaultView:"core",
   stops:[
-    { id:"qushui-am", kind:"main", cat:"spa", name:"취수이란팅에서 아침", zh:"曲水兰亭 (虹桥店)", time:"09:00 체크아웃",
-      sub:"아침 먹고 체크아웃, 래디슨에 짐 맡기고 외탄으로", lng:121.3975, lat:31.2000, addr:"上海市闵行区虹梅路3337号", hours:"24시간", amap:"曲水兰亭 虹梅路3337号",
+    { id:"qushui-am", kind:"main", cat:"spa", name:"취수이란팅에서 아침", zh:"曲水兰亭 (虹桥店)", time:"10:30 체크아웃",
+      sub:"아침 먹고 10:30 체크아웃, 래디슨에 짐 맡기고 외탄으로", lng:121.3975, lat:31.2000, addr:"上海市闵行区虹梅路3337号", hours:"24시간", amap:"曲水兰亭 虹梅路3337号",
       tips:["+ 24시간권은 입장 시각 기준이라 끝나는 시각을 확인하고 나오기",
-            "체크아웃 뒤 래디슨 컬렉션 하이랜드에 짐을 맡기고 11:00 리바이시에로 이동 (노션 메모)",
+            "10:30 체크아웃 뒤 래디슨 컬렉션 하이랜드에 짐을 맡기고 11:00 리바이시에로 이동 (노션 메모)",
             "+ 아침이 애매하면 근처 KOMEDA’S COFFEE로 (점선 후보)",
             "+ 숙소까지 차로 30분 안팎"] },
     { id:"libaixie", kind:"main", cat:"food", name:"리바이셰 게살국수", zh:"李百蟹·蟹黄面·江景餐厅 (外滩22号 3F)", time:"11:00~12:00 이른 점심",
@@ -723,7 +723,7 @@ const DAYS = [
   key:"d28", date:"2026-12-28", dnum:"28", dow:"월", dowFull:"월요일", short:"조계지",
   title:"플라타너스 길 산책과 신천지 저녁",
   areas:["프랑스 조계","쉬후이","신천지"],
-  flag:{ t:"아마수작은 오전에 미니프로그램으로 주문", s:"대기가 1~2시간이라 오전에 걸고 오후에 신천지에서 픽업. 저녁 夜上海는 12/14 무렵 따종디엔핑 예약이 열려요" },
+  flag:{ t:"아마수작은 오전에 미니프로그램으로 주문", s:"대기가 1~2시간이라 오전에 걸고 오후에 신천지에서 픽업. 저녁 夜上海는 18:30 · 2인 예약 확정" },
   startHotel:true, endHotel:true, showHotel:true,
   views:[{ key:"stops", label:"조계지 일대", ids:["captain","wukang","iccf","sinan","amashouzuo","yeshanghai"] },{ key:"am", label:"아침", ids:AM_VIEW },{ key:"all", label:"전체 동선" }],
   defaultView:"stops",
@@ -754,10 +754,11 @@ const DAYS = [
       badges:["미니프로그램 주문"],
       tips:["+ 겨울엔 热的(따뜻하게), 덜 달게는 少糖",
             "+ 신천지 스쿠먼(石库门) 골목과 광장을 같이 둘러보기"] },
-    { id:"yeshanghai", kind:"main", cat:"food", name:"예상하이", zh:"夜上海 (新天地 无限极荟 3F)", time:"18:00 저녁",
+    { id:"yeshanghai", kind:"main", cat:"food", name:"예상하이", zh:"夜上海 (新天地 无限极荟 3F)", time:"18:30 저녁 (2인 예약 확정)",
       sub:"신천지 상해요리, 오리도 유명", lng:121.4748, lat:31.2205, addr:"上海市黄浦区新天地 无限极荟3楼 夜上海", hours:"11:00–14:30, 17:00–22:30",
-      amap:"夜上海 新天地", badges:["따종디엔핑 예약"],
-      tips:["아마수작 픽업, 신천지 산책과 같은 권역이라 동선이 깔끔해요 (노션 메모)",
+      amap:"夜上海 新天地", badges:["예약 확정","2인"],
+      tips:["12/15 전화·메일로 18:30 · 성인 2명 예약 확정 — 예약 번호 없이 현장에서 예약자 이름으로 확인, 보증금·중국 번호 불필요 (노션 메모)",
+            "아마수작 픽업, 신천지 산책과 같은 권역이라 동선이 깔끔해요 (노션 메모)",
             "12/27 京云华에서 오리를 먹으면 여기선 상해요리 위주로 (노션 메모)"] },
     bf("dexingguan", { kind:"cand", slot:"아침 후보", anchor:"hotel" }),
     bf("shendacheng", { kind:"cand", slot:"아침 후보", anchor:"hotel" }),
@@ -786,10 +787,10 @@ const DAYS = [
 {
   key:"d29", date:"2026-12-29", dnum:"29", dow:"화", dowFull:"화요일", short:"징안",
   title:"소롱바오 오픈런, 징안사와 헤드스파",
-  areas:["난징동루","징안사","난징시루"],
-  flag:{ t:"점심은 점도덕 딤섬 (쑤허완 万象天地점)", s:"아침은 莱莱小笼 8시 오픈런, 저녁 양꼬치는 16:30~17:00에 위챗 원격 대기" },
+  areas:["난징동루","징안사","중산공원","난징시루"],
+  flag:{ t:"점심은 点都德 龙之梦店, 15:00 프라다 롱자이 Mi-Shang 카페", s:"아침은 莱莱小笼 8시 오픈런. 15:00 미샹은 2인 예약 확정, 16:30~17:00에 헌지우이치엔 위챗 원격 대기" },
   startHotel:true, endHotel:true, showHotel:true,
-  views:[{ key:"stops", label:"난징시루", ids:["jingan","spottable","zhangyuan","diandude","mushiji","henjiu"] },{ key:"walk", label:"시티워크", ids:["suhehaus","xiniu","fotografiska","cometa"] },{ key:"am", label:"아침", ids:AM_VIEW },{ key:"all", label:"전체 동선" }],
+  views:[{ key:"stops", label:"난징시루·중산공원", ids:["jingan","spottable","zhangyuan","diandude","rongzhai","mushiji","henjiu"] },{ key:"walk", label:"시티워크", ids:["suhehaus","xiniu","fotografiska","cometa"] },{ key:"am", label:"아침", ids:AM_VIEW },{ key:"all", label:"전체 동선" }],
   defaultView:"stops",
   stops:[
     bf("lailai", { kind:"main", time:"08:00 오픈런", sub:"숙소에서 걸어서 8분, 게살 소롱바오로 아침" }),
@@ -807,18 +808,32 @@ const DAYS = [
     { id:"zhangyuan", kind:"main", cat:"sight", name:"장위안 스쿠먼 골목", zh:"张园", time:"11:20",
       sub:"오래된 스쿠먼 골목을 정비한 거리", lng:121.4600, lat:31.2282, addr:"上海市静安区威海路590弄 张园", amap:"张园",
       tips:["+ 상하이에 남은 가장 큰 스쿠먼 건축군을 고쳐 전시와 상점이 들어선 곳, 사진 찍기 좋아요",
-            "+ 점심 점도덕(万象天地점)까지 택시로 10~15분"] },
-    { id:"diandude", kind:"main", cat:"food", name:"점도덕 딤섬", zh:"点都德", time:"12:00 점심",
-      sub:"광둥식 딤섬, 쑤허완 万象天地점", lng:121.4815, lat:31.2443, addr:"上海市静安区福建北路100号 苏河湾万象天地东里 LG257~261",
-      amap:"点都德 万象天地店",
-      tips:["+ 시그니처 홍미창펀(찹쌀피+튀김+새우), 상탕차이신, 오이절임 추천. 볶음면, 완탕면은 건너뛰어도 OK",
-            "+ 쑤저우강 북쪽 쑤허완 万象天地 지하 2층(LG). 징안구에서 난징시루 쪽엔 지점이 없어서 여기가 가까워요",
-            "+ 바로 옆이 쑤허하우스라 시티워크 후보와 이어 붙이기 좋아요",
-            "+ 식사 후 헤드스파(吴江路)까지 택시로 10~15분"],
-      warn:["+ 주소는 지도 사이트 정보라 오래됐을 수 있어요. 가기 전에 고덕지도나 따종디엔핑에서 영업 여부 확인"] },
-    { id:"mushiji", kind:"main", cat:"spa", name:"무씨지 헤드스파", zh:"沐四季 (南京西路店)", time:"15:00",
+            "+ 점심 点都德(龙之梦店)까지 2호선 南京西路역에서 中山公园역까지 두 정거장, 택시로 15~20분"] },
+    { id:"diandude", kind:"main", cat:"food", name:"점도덕 딤섬", zh:"点都德 (龙之梦店)", time:"12:00 점심",
+      sub:"광둥식 딤섬, 中山公园역 龙之梦购物中心 7층", lng:121.4152, lat:31.2186, addr:"上海市长宁区长宁路1018号 龙之梦购物中心 7层 7089",
+      hours:"09:00–22:00", tel:tel("021-6226-2228","tel:+862162262228"), amap:"点都德 龙之梦店", badges:["2·3·4호선 中山公园역 직결"],
+      tips:["12/29 점심은 点都德 龙之梦店 (대안 大宁久光店) (노션 메모)",
+            "오전 8:50 현장 取号·9:00 호출 시작, 9:30부터 ‘美味不用等’ 앱으로 원격 取号 (공식 위챗은 불가) (노션 메모)",
+            "차위페이 ¥8/인, 1인 ¥100 안팎 — 2024년 현장 안내 기준이라 방문 전 앱에서 재확인 (노션 메모)",
+            "静安寺에서 2호선 두 정거장, 차로 5.9km 18분 (노션 메모)",
+            "+ 시그니처 홍미창펀(찹쌀피+튀김+새우), 상탕차이신, 오이절임 추천. 볶음면, 완탕면은 건너뛰어도 OK",
+            "+ 식사 후 荣宅 미샹까지 택시로 15~20분"],
+      warn:["+ 주소·영업시간은 지도 사이트 정보라 오래됐을 수 있어요. 가기 전에 고덕지도나 따종디엔핑에서 한 번 더 확인"] },
+    { id:"rongzhai", kind:"main", cat:"cafe", name:"프라다 롱자이 미샹", zh:"荣宅 Mi-Shang", time:"15:00 애프터눈티 (2인 예약 확정)",
+      sub:"프라다가 복원한 저택의 애프터눈티 카페", lng:121.4575, lat:31.2280, addr:"上海市静安区陕西北路186号 荣宅 2F",
+      hours:"10:00–22:00 (카페 10:00–13:00 · 애프터눈티 14:00–16:00 · 칵테일바 16:30–22:00)", tel:tel("+86 21 2218 0388","tel:+862122180388"), email:"mishang.rsvn@prada.com",
+      amap:"荣宅 Mi-Shang", badges:["예약 확정","2인"],
+      tips:["12/15 위챗 미니프로그램 ‘迷上PRADA荣宅’으로 15:00 2인 애프터눈티 예약 확정 (노션 메모)",
+            "보증금 ¥300은 방문 후 환불 (노션 메모)",
+            "애프터눈티는 14:00–16:00 시간대, 운영·시간은 방문 전에 재확인 (노션 메모)",
+            "南京西路역(2·12·13호선) 도보 7~10분, 张园에서 걸어서 5분 안팎",
+            "+ 1918년에 지은 저택을 프라다가 복원한 곳이라 식사 전후로 건물도 둘러보기",
+            "+ 예약 확정 화면은 캡처해 두기"],
+      warn:["+ 15:00에 맞춰 점심 뒤 14:30쯤 이동"] },
+    { id:"mushiji", kind:"main", cat:"spa", name:"무씨지 헤드스파", zh:"沐四季 (南京西路店)", time:"오후 (미샹 다음)",
       sub:"60~90분 헤드스파", lng:121.4603, lat:31.2297, addr:"上海市静安区吴江路158号 中创大厦806室", amap:"沐四季 吴江路",
       tips:["오후에 60~90분 헤드스파 (노션 메모)",
+            "15:00 荣宅 미샹 애프터눈티 다음 오후 일정 — 헌지우이치엔 원격 대기(16:30~17:00)와 시간을 맞춰 보기",
             "스파 들어가기 직전에 헌지우이치엔 원격 대기를 걸어두면 시간이 딱 맞아요",
             "+ 세기 조절은 轻一点(살살) / 重一点(세게)",
             "+ 끝나면 머리를 다 말리고 나가기. 帮我吹干头发(머리 말려주세요)"],
@@ -843,6 +858,13 @@ const DAYS = [
       sub:"와규덮밥과 망고스틴 빙수", lng:121.4715, lat:31.2445, addr:"上海市静安区西藏北路166号 静安大悦城南座8楼",
       hours:"11:00–14:00, 16:30–21:00", amap:"呆板 静安大悦城",
       tips:["+ 호텔에서 차로 5~10분"] },
+    { id:"diandude-daning", kind:"cand", slot:"점심 대안", anchor:"diandude", cat:"food", name:"점도덕 다닝광점", zh:"点都德 (大宁久光店)", approx:true,
+      sub:"龙之梦店 대안, 静安구 共和新路", lng:121.4515, lat:31.2763, addr:"上海市静安区共和新路2188号 上海久光中心 4层 M406-407",
+      tel:tel("021-5681-9995","tel:+862156819995"), amap:"点都德 大宁久光店",
+      tips:["점도덕 龙之梦店 대안 (노션 메모)",
+            "静安寺에서 차로 9.2km 약 21분 (노션 메모)",
+            "+ 영업시간은 따종디엔핑에 표기가 없어 미확인"],
+      warn:["+ 지도 위치는 대략적인 표시예요"] },
     { id:"suhehaus", kind:"cand", slot:"시티워크 후보", anchor:"diandude", cat:"sight", name:"쑤허하우스", zh:"苏河皓司 SUHE HAUS",
       sub:"1931년 은행 창고를 바꾼 아르데코 전시 공간", lng:121.4742, lat:31.2440, addr:"上海市静安区文安路30号", hours:"화~토 10:30–18:00 (일·월 휴관)",
       amap:"苏河皓司 SUHE HAUS",
@@ -871,7 +893,7 @@ const DAYS = [
   key:"d30", wide:true, date:"2026-12-30", dnum:"30", dow:"수", dowFull:"수요일", short:"귀국",
   title:"아침 국수 먹고 귀국",
   areas:["난징동루","푸둥공항"],
-  flag:{ t:"09:20 호텔 출발", s:"13:10 OZ0364 탑승, 인천 16:00 도착" },
+  flag:{ t:"09:20 호텔 출발", s:"13:10 KE886 탑승, 인천 제2터미널 16:00 도착" },
   startHotel:true, endHotel:false, showHotel:false,
   views:[{ key:"all", label:"전체 동선" },{ key:"am", label:"아침", ids:AM_VIEW }], defaultView:"all",
   stops:[
@@ -883,12 +905,12 @@ const DAYS = [
             "+ 체크아웃 기본은 12:00. 짐은 전날 밤에 정리",
             "+ 남은 위안화와 알리페이 잔액 확인"] },
     { id:"pvg-out", kind:"main", cat:"plane", name:"푸둥공항 T1", zh:"浦东国际机场 1号航站楼", time:"13:10 출발",
-      sub:"OZ0364 인천행", lng:121.8025, lat:31.1505, addr:"上海浦东国际机场1号航站楼 (出发层)", amap:"浦东国际机场T1航站楼",
+      sub:"KE886 인천 제2터미널행", lng:121.8025, lat:31.1505, addr:"上海浦东国际机场1号航站楼 (出发层)", amap:"浦东国际机场T1航站楼",
       legNext:"비행 약 1시간 50분",
       tips:["+ 09:20에 출발하면 10시 20분쯤 도착해서 여유 있어요",
             "+ 보조배터리는 꼭 기내에. 용량 표시가 잘 보이는 제품으로"] },
-    { id:"f-in", kind:"flight", cat:"plane", name:"인천 도착", time:"16:00", sub:"OZ0364, 한국 시각",
-      info:[["편명","OZ0364"],["출발","12/30(수) 13:10 상하이 푸둥 T1"],["도착","16:00 인천 (한국 시각)"]],
+    { id:"f-in", kind:"flight", cat:"plane", name:"인천 도착", time:"16:00", sub:"KE886, 한국 시각",
+      info:[["편명","KE886"],["출발","12/30(수) 13:10 상하이 푸둥 T1"],["도착","16:00 인천 제2터미널 (한국 시각)"]],
       tips:["+ 한국 시각은 중국보다 1시간 빨라요"] },
     bf("shendacheng", { kind:"cand", slot:"아침 후보", anchor:"hotel" }),
     bf("jianbing", { kind:"cand", slot:"아침 후보", anchor:"hotel" }),
@@ -1120,7 +1142,7 @@ function artSVG(spec){
 }
 
 /* ---------- restaurant details: reservations + dishes ("+ " / add:true = not from the Notion page) ---------- */
-const RES = { walk:["예약 없이 OK","ok"], visit:["현장 방문","ok"], queue:["현장 대기","soft"], remote:["원격 대기","soft"], order:["사전 주문","soft"], book:["예약 권장","acc"], must:["예약 필수","acc"] };
+const RES = { walk:["예약 없이 OK","ok"], visit:["현장 방문","ok"], queue:["현장 대기","soft"], remote:["원격 대기","soft"], order:["사전 주문","soft"], book:["예약 권장","acc"], must:["예약 필수","acc"], done:["예약 확정","ok"] };
 const DAIBAN = { photo:"呆板 日式料理 上海", cover:"rice:wagyu",
   res:{ lv:"queue", when:"당일 점심 오픈(11:00) 전후", how:["+ 따종디엔핑에서 呆板을 검색해 排队 버튼이 있으면 원격 대기, 없으면 현장 대기","+ 점심 오픈 직후가 가장 여유 있어요"] },
   dishes:[ { ko:"와규덮밥", zh:"和牛丼", note:"대표 메뉴", art:"rice:wagyu" }, { ko:"망고스틴 빙수", zh:"山竹刨冰", note:"후식으로 꼭", art:"dessert:bingsu" } ] };
@@ -1136,6 +1158,7 @@ function shopHTML(){
     <ul class="bul"><li><span><b>소품 쇼핑</b> 미니소 핑크, KKV (노션 메모)</span></li></ul></section>`;
 }
 const FOOD = {
+  "qushui": { res:{ lv:"done", when:"12/26 저녁 ~ 12/27 10:30", how:["클룩에서 24시간권(2인) 예약 확정 (노션 메모)","예약번호와 바우처는 클룩 앱 예약 내역에서 확인","입장할 때 여권 실물이 필요해요 (노션 메모)","+ 24시간권은 입장 시각 기준이라 끝나는 시각을 확인하고 나오기"] } },
   "komeda": { photo:"Komeda's Coffee 金虹桥", cover:"dessert:shironoir",
     res:{ lv:"walk", when:"필요 없어요", how:["+ 예약 없이 바로 들어가요"] },
     dishes:[ { ko:"시로누아르", note:"데니시 빵 위에 소프트아이스크림을 올린 대표 디저트", add:true, art:"dessert:shironoir", q:"Komeda's Coffee 金虹桥 Shiro Noir" },
@@ -1218,7 +1241,7 @@ const FOOD = {
              { ko:"와사비 오리발", zh:"芥末鸭掌", add:true, art:"feet" },
              { ko:"절기 메뉴", zh:"二十四节气菜单", note:"제철 재료로 만든 메뉴가 따로 있어요", add:true, art:"course" } ] },
   "yeshanghai": { photo:"夜上海 新天地", cover:"braise",
-    res:{ lv:"book", when:"12/14 무렵 예약 오픈 (2주 전)", how:["따종디엔핑 예약이 2주 전에 열려요 (노션 메모)","+ 예약이 열리는 날 바로 잡아두기"] },
+    res:{ lv:"done", when:"12/28 18:30 · 성인 2명 예약 확정", how:["12/15 중국어 전화로 2인 예약 확정, 같은 날 17:10 예약 성공 메일 회신으로 한 번 더 확인 (노션 메모)","예약 번호 없이 현장에서 예약자 이름으로 확인, 보증금·중국 번호 불필요 (노션 메모)","+ 18:30보다 조금 일찍 도착하면 이름을 말해 자리를 확인"] },
     dishes:[ { ko:"상해요리", zh:"本帮菜", note:"오리는 京云华에서 먹었으니 홍샤오러우 같은 상하이식 요리 위주로", add:true, art:"braise", q:"夜上海 新天地 招牌菜" },
              { ko:"북경오리 반 마리", zh:"北京烤鸭", note:"반 마리 ¥168", art:"duck" } ] },
   "hugongguan": { photo:"沪公馆 外滩22号", cover:"braise",
@@ -1243,10 +1266,14 @@ const FOOD = {
     res:{ lv:"walk", when:"필요 없어요", how:["+ 예약 없이 들르는 카페예요"] },
     dishes:[ { ko:"올인원 세트", note:"원두 하나로 블랙, 밀크, 시그니처 세 잔", add:true, art:"coffee:set", q:"SPOT TABLE 何东旧居 一豆三喝" } ] },
   "diandude": { photo:"点都德 红米肠粉", cover:"course",
-    res:{ lv:"queue", when:"당일 점심, 11:30 전후", how:["+ 따종디엔핑에서 点都德를 검색해 排队/取号 버튼이 있으면 원격 대기, 없으면 현장 대기","+ 점심 피크(12~13시) 전에 도착하면 여유 있어요"] },
+    res:{ lv:"queue", when:"12/29 12:00 점심 · 龙之梦店", how:["오전 8:50 현장 取号·9:00 호출 시작, 9:30부터 ‘美味不用等’ 앱으로 원격 取号 (공식 위챗은 불가) (노션 메모)","차위페이 ¥8/인, 1인 ¥100 안팎 — 방문 전 앱에서 재확인 (노션 메모)","+ 따종디엔핑에서 点都德를 검색해 排队/取号 버튼이 있으면 원격 대기, 없으면 현장 대기","+ 점심 피크(12~13시) 전에 도착하면 여유 있어요"] },
     dishes:[ { ko:"홍미창펀", zh:"红米肠粉", note:"찹쌀피+튀김+새우, 시그니처", add:true, art:"course", q:"点都德 红米肠粉" },
              { ko:"상탕차이신", zh:"上汤菜心", note:"맑은 육수에 데친 채소", add:true, art:"course", q:"点都德 上汤菜心" },
              { ko:"오이절임", zh:"腌黄瓜", note:"느끼함을 잡아줘요", add:true, art:"course", q:"点都德 拍黄瓜" } ] },
+  "rongzhai": { photo:"荣宅 Mi-Shang", cover:"course",
+    res:{ lv:"done", when:"12/29 15:00 · 2인 위챗 예약 확정", how:["12/15 위챗 미니프로그램 ‘迷上PRADA荣宅’으로 15:00 2인 애프터눈티 예약 확정 (노션 메모)","보증금 ¥300은 방문 후 환불 (노션 메모)","카페 10:00–13:00 · 애프터눈티 14:00–16:00 · 칵테일바 16:30–22:00 (현장 안내 기준) (노션 메모)","+ 예약 확정 화면은 캡처해 두기"] },
+    dishes:[ { ko:"애프터눈티", zh:"下午茶", note:"15:00 · 2인 예약", art:"course", q:"荣宅 Mi Shang 下午茶" },
+             { ko:"디저트와 차", note:"메뉴는 현장에서 확인", add:true, art:"dessert", q:"荣宅 Mi Shang 甜品" } ] },
   "henjiu": { photo:"很久以前羊肉串", cover:"skewer:lamb", shot:IMG_HENJIU_THREAD, shotCap:"스레드 @mistymorning___ 헌지우이치엔 단골의 비주류 메뉴 추천",
     res:{ lv:"remote", when:"당일 16:30~17:00", how:["위챗에서 很久以前 공식 계정이나 미니프로그램을 찾아 원격 대기 (노션 메모)","+ 영업이 오후 5시부터라 그 전에 번호를 받아두는 방식이에요","+ 따종디엔핑 排队 버튼으로도 확인","+ 번호가 지나가면 대기 화면을 직원에게 보여주고 복구되는지 물어보기"] },
     menuNote:"북경대·인민대 교환학생이 정리한 메뉴 기준, 2인 ¥292 선",
@@ -1315,14 +1342,17 @@ function anchorLine(s, d){
   return `<span class="sec-leg">${ic(L.mode === "walk" ? "walk" : "car")}<span>${esc(nm)}${L.min === 0 ? " 바로 옆" : `에서 ${esc(L.text)}`}</span></span>`;
 }
 const RES_PLAN = [
+  { t:"예약 확정", items:[
+    ["d26","qushui","曲水兰亭 취수이란팅 24시간권","12/26 저녁 ~ 12/27 10:30","클룩 예약 확정 · 2인, 입장할 때 여권 실물"],
+    ["d28","yeshanghai","夜上海","12/28 18:30 저녁","2인 예약 확정 · 현장에서 예약자 이름으로 확인"],
+    ["d29","rongzhai","荣宅 Mi-Shang","12/29 15:00 애프터눈티","2인 위챗 예약 확정 · 보증금 ¥300 방문 후 환불"] ]},
   { t:"출발 전에 예약해 두기", items:[
-    ["d27","xmas","와이탄위안 크리스마스 마켓","12/27 12:30~14:00","위챗 SmTk 또는 SmartShanghai 사전예매, 주말 ¥38, 현장 ¥48"],
-    ["d28","yeshanghai","夜上海","12/28 저녁","따종디엔핑 예약이 2주 전(12/14 무렵) 열려요"] ]},
+    ["d27","xmas","와이탄위안 크리스마스 마켓","12/27 12:30~14:00","위챗 SmTk 또는 SmartShanghai 사전예매, 주말 ¥38, 현장 ¥48"] ]},
   { t:"그날 대기·주문 걸기", items:[
     ["d27","libaixie","李百蟹 게살국수","12/27 11:00~12:00 점심","현장 줄서기, 10:00 오픈, 12시 피크 전 11시대가 한산"],
     ["d27","jingyunhua","京云华","12/27 17:00 저녁","토·일요일 전화 예약 불가, 현장 번호표 웨이팅만, 17시쯤 한산"],
     ["d28","amashouzuo","阿嬷手作","12/28 오전 주문","미니프로그램으로 오전에 주문, 오후 픽업"],
-    ["d29","diandude","点都德 万象天地店","12/29 점심","따종디엔핑 원격 대기 또는 현장 대기"],
+    ["d29","diandude","点都德 龙之梦店","12/29 12:00 점심","오전 9:30부터 美味不用等 앱 원격 取号 또는 현장 대기"],
     ["d29","lailai","莱莱小笼","12/29 08:00 오픈런","줄 서며 미리 주문·결제, 대기 20~30분"],
     ["d29","henjiu","很久以前 양꼬치","12/29 저녁","16:30~17:00 위챗 원격 대기"] ]},
   { t:"대안으로 바꿀 때", items:[
@@ -1412,16 +1442,19 @@ const MAPNAME = { "qushui":"취수이란팅", "qushui-am":"취수이란팅", "ko
   "dahuchun":"다후춘", "jianbing":"지엔빙", "shendacheng":"선다청", "lailai":"라이라이 샤오롱",
   "captain":"캡틴 조지", "wukang":"우캉맨션", "iccf":"ICCF 가든", "sinan":"쓰난공관", "amashouzuo":"신천지 아마수작", "yeshanghai":"예상하이",
   "linshi":"임시정부 청사", "tianzifang":"톈쯔팡", "daiban-ryg":"다이반", "dadong":"다둥",
-  "jingan":"징안사", "spottable":"스팟 테이블", "zhangyuan":"장위안", "diandude":"점도덕", "mushiji":"무씨지 헤드스파", "henjiu":"헌지우이치엔",
+  "jingan":"징안사", "spottable":"스팟 테이블", "zhangyuan":"장위안", "diandude":"점도덕", "rongzhai":"롱자이 미샹", "diandude-daning":"점도덕 다닝점", "mushiji":"무씨지 헤드스파", "henjiu":"헌지우이치엔",
   "hugongguan":"후궁관", "chenglonghang":"청룽항 셰왕푸", "mulino":"물리노", "daiban-joy":"다이반", "suhehaus":"SUHE HAUS", "xiniu":"코뿔소 서점", "fotografiska":"포토그라피스카", "cometa":"COMETA" };
 DAYS.forEach(d => d.stops.forEach(st => { if (MAPNAME[st.id]) st.mapName = MAPNAME[st.id]; }));
 
 const CHECK = [
+  { g:"예약 확정", items:[
+    { id:"c-qushui", t:"취수이란팅 24시간권 (12/26~27)", s:"클룩 예약 확정 · 2인 · 입장할 때 여권 실물" },
+    { id:"c-yeshang", t:"夜上海 (12/28 18:30 · 2인)", s:"전화·메일 예약 확정 · 현장에서 예약자 이름으로 확인" },
+    { id:"c-rongzhai", t:"프라다 롱자이 Mi-Shang (12/29 15:00 · 2인)", s:"위챗 미니프로그램 예약 확정 · 애프터눈티 · 보증금 ¥300 방문 후 환불" }
+  ]},
   { g:"출발 전에 예약하기", items:[
-    { id:"c-qushui", t:"취수이란팅 24시간권 다시 예매", s:"11/27 이후 클룩에서 재예매, 또는 현장 결제" },
     { id:"c-xmas", t:"크리스마스 마켓 티켓 예매", s:"12/27 12:30~14:00 타임슬롯 권장. SmartShanghai 또는 위챗 SmTk. 주말 ¥38, 현장 ¥48, 매진 주의" },
     { id:"c-pickup", t:"트립닷컴 공항 픽업 예약", s:"12/26 PVG T1 → 취수이란팅, 픽업 15:50. 견적과 취소 규정 확인" },
-    { id:"c-yeshang", t:"夜上海 따종디엔핑 예약", s:"12/28 저녁. 2주 전(12/14 무렵)에 예약이 열려요" },
     { id:"c-spa", t:"+ 沐四季 헤드스파 시간 확인", s:"12/29 오후, 60~90분" }
   ]},
   { g:"앱과 통신", items:[
@@ -2338,8 +2371,8 @@ const App = (() => {
 
       ${resGuideHTML()}
       <section class="p-sec" id="p-book"><h2>항공과 숙소</h2>
-        ${ticket("OZ0365", "12월 26일 토요일", "ICN", "14:10", "인천", "PVG", "15:10", "푸둥 T1, 현지 시각", "약 2시간")}
-        ${ticket("OZ0364", "12월 30일 수요일", "PVG", "13:10", "푸둥 T1", "ICN", "16:00", "인천, 한국 시각", "약 1시간 50분")}
+        ${ticket("KE889", "12월 26일 토요일", "ICN", "14:10", "인천 제2터미널", "PVG", "15:10", "푸둥 T1, 현지 시각", "약 2시간")}
+        ${ticket("KE886", "12월 30일 수요일", "PVG", "13:10", "푸둥 T1", "ICN", "16:00", "인천 제2터미널, 한국 시각", "약 1시간 50분")}
         <div class="hotel-card">
           <div class="hc-head"><b>래디슨 컬렉션 하이랜드 상하이</b><span class="zh" lang="zh-CN">${HOTEL.zh}</span></div>
           <div class="hc-dates"><div><small>체크인</small><b>12/27(일) 14:00</b></div><div><small>체크아웃</small><b>12/30(수) 12:00</b></div></div>
