@@ -475,6 +475,7 @@ main{max-width:1240px;margin:0 auto;padding:0 0 calc(40px + env(safe-area-inset-
 .seg .tab[aria-selected="true"]{background:var(--ink);color:var(--bg)}
 .wx-top svg{width:60px;height:60px}
 .cp{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px}.cp .mini{min-height:44px;padding:9px 13px;font-size:13.5px}
+.chk .cp{margin:0 0 12px 36px}
 .vqr{display:block;width:100%;max-width:320px;height:auto;margin:10px 0 0;border-radius:14px;background:#fff;border:1px solid var(--line)}
 </style>
 </head>
@@ -823,6 +824,13 @@ const DAYS = [
     bf("dexingguan", { kind:"cand", slot:"아침 후보", anchor:"hotel" }),
     bf("shendacheng", { kind:"cand", slot:"아침 후보", anchor:"hotel" }),
     bf("jianbing", { kind:"cand", slot:"아침 후보", anchor:"hotel" }),
+    { id:"mollytea", kind:"cand", slot:"밀크티 후보", anchor:"amashouzuo", cat:"tea", name:"몰리티 신천지점", zh:"茉莉奶白 (上海新天地店)",
+      sub:"피스타치오 자스민티, 아마수작 대기가 길면 여기로", lng:121.4746, lat:31.2184, addr:"上海市黄浦区兴业路123弄 新天地时尚购物中心一期3楼", amap:"茉莉奶白 上海新天地店",
+      tel:tel("199-0185-2713","tel:+8619901852713"),
+      tips:["+ 인스타 cozymag_가 단짠단짠하다고 꼭 마셔보라고 한 메뉴예요",
+            "+ 아마수작과 같은 신천지라 28일 16:15에 들르면 돼요",
+            "+ 피스타치오 가루가 가라앉으니 받자마자 마시는 게 좋아요"],
+      warn:["+ 영업시간은 확인하지 못했어요. 가기 전에 고덕지도에서 보세요"] },
     { id:"linshi", kind:"cand", slot:"오후 들를 곳 후보", anchor:"amashouzuo", cat:"sight", name:"대한민국 임시정부 청사", zh:"大韩民国临时政府旧址",
       sub:"+ 신천지 바로 옆", lng:121.4762, lat:31.2163, addr:"上海市黄浦区马当路306弄4号", amap:"大韩民国临时政府旧址",
       tips:["+ 신천지에서 걸어서 5분 안팎이라 함께 들르기 좋아요"],
@@ -1149,8 +1157,8 @@ const ART = {
   drink(v){
     if (v === "bottle") return aSh(57, 10) + `<path d="M27 7 h10 v7 q5.4 4 5.4 11 v27 q0 4 -4 4 h-12.8 q-4 0 -4 -4 v-27 q0 -7 5.4 -11z" fill="#F4A73E"/><rect x="26.4" y="4" width="11.2" height="4.4" rx="1.6" fill="#B9BEC4"/><rect x="21.6" y="31" width="20.8" height="12" rx="2" fill="#FFFFFF"/><path d="M24 37 h16" stroke="#2C5AA0" stroke-width="2.6" stroke-linecap="round"/><path d="M29 17 v32" stroke="#fff" stroke-width="1.6" opacity=".45" stroke-linecap="round"/>`;
     const red = v === "red";
-    return aSh(57.4, 12) + `<path d="M18 15 h28 l-4 39 q-.4 3 -3.4 3 h-13.2 q-3 0 -3.4 -3 z" fill="#FFFFFF" stroke="#E2DACB"/><path d="M19.4 26 h25.2 l-2.8 27 q-.3 2 -2.4 2 h-14.8 q-2.1 0 -2.4 -2 z" fill="${red ? "#E0465A" : "#D7AF85"}"/>`
-      + (red ? `<path d="M19.4 26 h25.2 l-1 10 h-23.2z" fill="#F7A9B2" opacity=".85"/>` : `<g fill="#3B2A22"><circle cx="26" cy="51" r="1.9"/><circle cx="31" cy="52" r="1.9"/><circle cx="36" cy="51" r="1.9"/><circle cx="28.6" cy="47.6" r="1.7"/><circle cx="33.6" cy="48" r="1.7"/></g>`)
+    return aSh(57.4, 12) + `<path d="M18 15 h28 l-4 39 q-.4 3 -3.4 3 h-13.2 q-3 0 -3.4 -3 z" fill="#FFFFFF" stroke="#E2DACB"/><path d="M19.4 26 h25.2 l-2.8 27 q-.3 2 -2.4 2 h-14.8 q-2.1 0 -2.4 -2 z" fill="${red ? "#E0465A" : v === "green" ? "#EFE2BE" : "#D7AF85"}"/>`
+      + (red ? `<path d="M19.4 26 h25.2 l-1 10 h-23.2z" fill="#F7A9B2" opacity=".85"/>` : v === "green" ? `<path d="M19.4 26 h25.2 l-1.2 11 q-6 3 -11.4 0 t-11.4 0z" fill="#A9CF9A"/>` : `<g fill="#3B2A22"><circle cx="26" cy="51" r="1.9"/><circle cx="31" cy="52" r="1.9"/><circle cx="36" cy="51" r="1.9"/><circle cx="28.6" cy="47.6" r="1.7"/><circle cx="33.6" cy="48" r="1.7"/></g>`)
       + `<rect x="16" y="12" width="32" height="5" rx="2" fill="#F1ECE1" stroke="#E2DACB"/><path d="M36 3 l-3 22" stroke="#6E5A4A" stroke-width="3.2" stroke-linecap="round"/>`;
   },
   coffee(v){
@@ -1293,6 +1301,8 @@ const FOOD = {
     res:{ lv:"order", when:"14:15 주문, 16:15 픽업", how:["위챗 미니프로그램으로만 주문돼요 (노션 메모)","대기가 1~2시간이에요 (노션 메모)","+ 주문 대기 잔 수가 많으면 주문을 막아두는 지점도 있어요"] },
     dishes:[ { ko:"밀크티는 따뜻하게", note:"옵션에서 热(따뜻하게), 少糖(덜 달게) 고르기", add:true, art:"drink:milk", q:"阿嬷手作 新天地 奶茶" },
              { ko:"인기 메뉴부터", note:"미니프로그램의 热销(인기) 표시 순서로 고르면 실패가 적어요", add:true, art:"drink:milk", q:"阿嬷手作 招牌" } ] },
+  "mollytea": { photo:"茉莉奶白", cover:"drink:green",
+    dishes:[ { ko:"피스타치오 자스민티", zh:"开心果茉莉椰", note:"¥17~¥20. 자스민차에 코코넛과 피스타치오를 넣은 음료. 초록 크림이 올라간 그림에 招牌라고 적혀 있어요", add:true, art:"drink:green", q:"茉莉奶白 开心果茉莉椰" } ] },
   "dadong": { photo:"大董 环贸iapm", cover:"duck", tel:{ txt:"021-5466-5758", href:"tel:+862154665758" },
     res:{ lv:"book", when:"하루 전 전화 예약", how:["매장에 직접 전화로 예약 ☎ 021-5466-5758 (노션 메모)","+ 미쉐린 가이드도 저녁 6시 이후엔 늘 붐빈다고 적어뒀어요"] },
     dishes:[ { ko:"쑤부니 북경오리", zh:"酥不腻烤鸭", note:"바삭한 껍질의 대표 메뉴. 한 마리 ¥398 후기, 2명이면 반 마리 되는지 물어보기", add:true, art:"duck" },
@@ -2161,7 +2171,7 @@ const PLAN = {
     ["14:15","아마수작 주문","미니프로그램에 나오는 예상 대기를 보고 16:15에 맞추세요. 대기가 2시간이면 지금, 1시간이면 15:15에 주문해요. 밀린 잔이 많으면 주문을 막기도 하니 점심 뒤에 한 번 열어보세요.","q","amashouzuo"],
     ["14:30","ICCF 가든 정원 산책","","","iccf"],
     ["15:15","쓰난공관과 푸싱공원","","","sinan"],
-    ["16:15","신천지에서 아마수작 받고 쉬기","저녁까지 2시간쯤 여유가 있어요.","","amashouzuo"],
+    ["16:15","신천지에서 아마수작 받고 쉬기","저녁까지 2시간쯤 여유가 있어요. 신천지에 몰리티도 있으니 피스타치오 자스민티를 마셔봐도 좋아요.","","amashouzuo"],
     ["18:30","예상하이에서 저녁","2명 예약이에요. 예약 번호가 없어서 예약자 영문 이름과 전화번호 뒷자리로 확인해요.","fix","yeshanghai"],
     ["20:30","택시로 숙소",""]
   ],
@@ -2191,6 +2201,8 @@ const PLAN = {
   ]
 };
 const TODO = [
+  { id:"c-makeup", t:"출장 메이크업, chu_yan_studio", s:"받고 싶으면 출발 전에 위챗으로 날짜부터 물어보세요. 메이크업에 따라 ¥388~¥458이고 예약금은 하루에 ¥200이에요. 원하는 메이크업과 헤어 사진도 위챗으로 보내요. 인스타 cozymag_ 후기에서 본 가격이니 예약할 때 다시 확인하세요.",
+    n:[["위챗 ID","yanyan929273"],["인스타","chu_yan_studio"],["문의 문장","你好！我想预约上门化妆和发型，12月28日或29日上午，1位。地点是南京东路505号 丽笙精选海仑宾馆。请问哪天有空？需要多长时间？价格和上门费是多少？谢谢！"]] },
   { id:"c-xmas", t:"크리스마스 마켓 표 2장", s:"12월 26일까지. 위챗 미니프로그램 SmTk나 SmartShanghai 앱에서 12월 27일 16:30에 들어갈 수 있는 표를 사세요. 미리 사면 ¥38, 현장은 ¥48이고 붐비면 현장 판매를 멈출 수 있어요. 캡처한 표는 안 받아요." },
   { id:"c-spa", t:"무씨지 헤드스파 2명", s:"12월 28일까지. 12월 29일 16:30, 60분으로 자리가 있는지 확인하세요." },
   { id:"c-arrival", t:"온라인 입국카드 2명", s:"출발 전에 s.nia.gov.cn 에서 작성하세요. 가짜 사이트가 있어서 주소를 꼭 확인해야 해요. 못 했다면 도착해서 쓸 수도 있어요." }
@@ -2283,7 +2295,7 @@ function planHTML(d){
   let on = -1; if (localYMD(now) === d.date) rows.forEach((r, i) => { if (r[0] <= hm) on = i; });
   return `<section class="plan"><h2>시간표</h2><ol>${rows.map(([t, w, s, tag, id], i) => `<li${i === on ? ' class="now" aria-current="time"' : ""}><span class="pt">${t}</span><span>${id ? `<button class="pw" type="button" data-id="${id}">${esc(w)}</button>` : `<span class="pw">${esc(w)}</span>`}${tag ? `<span class="bd ${TAG[tag][1]}">${TAG[tag][0]}</span>` : ""}${s ? `<span class="pd">${zhWrap(esc(s))}</span>` : ""}</span></li>`).join("")}</ol></section>`;
 }
-const chkHTML = items => `<ul class="chk">${items.map(it => `<li><label><input type="checkbox" data-c="${it.id}" ${saved.checks[it.id] ? "checked" : ""}><span><span class="t">${zhWrap(esc(it.t))}</span>${it.s ? `<span class="s">${zhWrap(esc(it.s))}</span>` : ""}</span></label></li>`).join("")}</ul>`;
+const chkHTML = items => `<ul class="chk">${items.map(it => `<li><label><input type="checkbox" data-c="${it.id}" ${saved.checks[it.id] ? "checked" : ""}><span><span class="t">${zhWrap(esc(it.t))}</span>${it.s ? `<span class="s">${zhWrap(esc(it.s))}</span>` : ""}</span></label>${it.n ? `<span class="cp">${it.n.map(([l, v]) => `<button class="mini" type="button" data-copy="${esc(v)}">${ic("copy")}${esc(l)}${v.length < 20 ? " " + esc(v) : ""} 복사</button>`).join("")}</span>` : ""}</li>`).join("")}</ul>`;
 const bkHTML = (arr, cls = "") => `<ul class="bk ${cls}">${arr.map(([a, b, c, n, q]) => `<li><b>${esc(a)}</b><span class="bw">${esc(b)}</span><span class="bs">${zhWrap(esc(c))}</span>${q ? `<img class="vqr" src="${q}" alt="${esc(a)} 입장용 바우처 QR">` : ""}${n ? `<span class="cp">${n.map(([l, v]) => `<button class="mini" type="button" data-copy="${esc(v)}" aria-label="${esc(l)} ${esc(v)} 복사">${ic("copy")}${esc(l)} ${esc(v)}</button>`).join("")}</span>` : ""}</li>`).join("")}</ul>`;
 const PACK_IDS = PACK.flatMap(g => g.items.map(i => i.id));
 const cnt = ids => ids.filter(i => saved.checks[i]).length;
@@ -2664,7 +2676,7 @@ const App = (() => {
                "+ §원기운교 (袁记云饺)§새우 게알 만두 추천. 메이투안에서 袁记云饺를 검색해 주문 (상하이 배달음식 추천 릴스)",
                "§상해요리§달고 짜고 기름진 편이라 1~2곳만 가고 다양하게 먹기"])}
         <h3>밀크티 (한국 미입점 위주)</h3>
-        <ul class="tea">${[["아마수작","阿嬷手作"],["호상아이가","沪上阿姨"],["러러차","乐乐茶"],["유련차루","裕莲茶楼"],["찰리타운","CHARLIE TOWN"]].map(([k, z]) => `<li>${esc(k)}<span class="zi" lang="zh-CN">${esc(z)}</span></li>`).join("")}</ul>
+        <ul class="tea">${[["아마수작","阿嬷手作"],["호상아이가","沪上阿姨"],["러러차","乐乐茶"],["유련차루","裕莲茶楼"],["찰리타운","CHARLIE TOWN"],["몰리티","茉莉奶白"]].map(([k, z]) => `<li>${esc(k)}<span class="zi" lang="zh-CN">${esc(z)}</span></li>`).join("")}</ul>
       </section>
 
       ${shopHTML()}
